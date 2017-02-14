@@ -8,6 +8,7 @@ The Stitch cmd prompt is able to run the native commands of your OS including st
 ![](https://cloud.githubusercontent.com/assets/13227314/22951962/067c832c-f2c0-11e6-98ee-622fa76e7878.PNG)
 
 If at any time you are confused as to what a specific command does you can type "help" or "help command".
+
 ![](https://cloud.githubusercontent.com/assets/13227314/22951963/068e3874-f2c0-11e6-847b-f0e94eb97da0.PNG)
 ![](https://cloud.githubusercontent.com/assets/13227314/22952343/7c31464c-f2c1-11e6-8a6f-c424fb0a85f1.PNG)
 
