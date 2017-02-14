@@ -71,5 +71,8 @@ Now your Kali machine can connect to any payloads that are created from that win
 ## Pylib
 The Pylib folder contains different .py files which get read, the read contents get sent to the connected payload, and are then executed. This means that if you want to change the functionality of the cd command you do not need to recompile a new payload you only need to change the code inside of Pylib/cd.py
 
+### Keyloggers:
+The windows/osx/linux keylogger code can be found in: stitch_path/Application/Stitch_Vars/payload_code.py
+
 ## Updating
 As I have commented in one of my issues, this is not perfect and I know there are better tools out there to use such as metasploit. This is for people to study and learn; see how things can be done using python. I have a job, family, friends and updating this project/making this project the best isn't my number one priority. Hopefully you guys find this project helpful, teaches you some stuff you didn't already know or maybe helps give ideas on how you could improve your own project :]
